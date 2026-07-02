@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>点群 Character Tables 解题软件</title>
+    <title>Physical Chemistry IV 点群学习工具</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -12,15 +12,22 @@
         <div class="brand">
           <div class="mark">Γ</div>
           <div>
-            <h1>Character Tables</h1>
-            <p>点群理论查表与振动分析</p>
+            <h1>点群学习工具</h1>
+            <p>查表、约化、IR/Raman 判断</p>
           </div>
         </div>
+
         <label class="search">
           <span>搜索点群</span>
-          <input id="groupSearch" type="search" placeholder="例如 C2v, D4h, Oh" />
+          <input id="groupSearch" type="search" placeholder="C2v, D4h, Oh..." />
         </label>
-        <div id="groupList" class="group-list"></div>
+
+        <div class="side-tools">
+          <button id="finiteOnly" class="tool-toggle" type="button" aria-pressed="false">只看可计算点群</button>
+          <button id="clearInputs" class="tool-toggle" type="button">清空输入</button>
+        </div>
+
+        <div id="groupList" class="group-list" aria-label="点群列表"></div>
       </aside>
 
       <main class="content">
@@ -33,16 +40,17 @@
         </section>
 
         <nav class="tabs" aria-label="功能切换">
-          <button class="tab active" data-tab="table">查表</button>
-          <button class="tab" data-tab="workflow">解题流程</button>
-          <button class="tab" data-tab="guide">概念解释</button>
+          <button class="tab active" data-tab="table" type="button">查表</button>
+          <button class="tab" data-tab="solver" type="button">Γ3N 计算</button>
+          <button class="tab" data-tab="guide" type="button">判定与误区</button>
+          <button class="tab" data-tab="examples" type="button">例题预设</button>
         </nav>
 
         <section id="tablePanel" class="panel active">
           <div class="section-head">
             <div>
               <h3>Character Table</h3>
-              <p>表格来自你提供的 Excel，每一列是一类对称操作，每一行是不可约表示。</p>
+              <p>列是对称操作类，行是不可约表示；最后一列给出坐标、转动和二次函数基。</p>
             </div>
           </div>
           <div class="table-wrap">
@@ -51,15 +59,15 @@
           <div id="activitySummary" class="activity-grid"></div>
         </section>
 
-        <section id="workflowPanel" class="panel">
+        <section id="solverPanel" class="panel">
           <div class="workflow-layout">
             <div class="solver">
-              <div class="section-head">
+              <div class="section-head compact">
                 <div>
-                  <h3>振动表示计算器</h3>
-                  <p>先输入未移动原子数，软件会得到 Γ3N；也可以直接修改 Γ3N 的特征标。</p>
+                  <h3>Γ3N → Γvib</h3>
+                  <p>输入每类操作下的未移动原子数；需要时也可直接覆盖 Γ3N 特征标。</p>
                 </div>
-                <button id="resetSolver" class="ghost-button" type="button">重置</button>
+                <button id="resetSolver" class="ghost-button" type="button">重置本点群</button>
               </div>
               <div id="finiteNotice" class="notice"></div>
               <div class="solver-grid" id="solverGrid"></div>
@@ -68,32 +76,45 @@
               </div>
               <div id="solverResult" class="result-box"></div>
             </div>
+
             <div class="method">
-              <h3>标准思路</h3>
+              <h3>课程解题流程</h3>
               <ol id="methodSteps"></ol>
             </div>
           </div>
         </section>
 
         <section id="guidePanel" class="panel">
-          <div class="guide-grid">
-            <article>
-              <h3>怎么看 Character Table</h3>
-              <p>顶部每一列是一个对称操作类，行首是不可约表示。交叉格里的数就是该不可约表示在该操作类下的特征标。</p>
-            </article>
-            <article>
-              <h3>未移动原子</h3>
-              <p>做 Γ3N 时，不移动的原子才贡献。若一个原子被操作移动到别的位置，它在该操作下对特征标贡献为 0。</p>
-            </article>
-            <article>
-              <h3>约化公式</h3>
-              <p>ai = (1/h) Σ nR χΓ(R) χi(R)。h 是群阶，nR 是该类操作数，χΓ 是待分解表示的特征标。</p>
-            </article>
-            <article>
-              <h3>IR 与 Raman</h3>
-              <p>Γvib 中含 x、y、z 的不可约表示为 IR 活性；含 x2、y2、z2、xy、xz、yz 的不可约表示为 Raman 活性。</p>
-            </article>
+          <div class="guide-layout">
+            <div>
+              <div class="section-head">
+                <div>
+                  <h3>点群判定速查</h3>
+                  <p>先找最高阶旋转轴，再看垂直 C2、镜面、反演中心和特殊高对称。</p>
+                </div>
+              </div>
+              <div id="decisionGuide" class="guide-grid"></div>
+            </div>
+            <div>
+              <div class="section-head">
+                <div>
+                  <h3>容易扣分的细节</h3>
+                  <p>这些是做振动表示和活性判断时最常见的小错误。</p>
+                </div>
+              </div>
+              <div id="pitfallList" class="pitfall-list"></div>
+            </div>
           </div>
+        </section>
+
+        <section id="examplesPanel" class="panel">
+          <div class="section-head">
+            <div>
+              <h3>例题预设</h3>
+              <p>一键载入未移动原子数，适合对照 Lecture 5/6 的解题套路。</p>
+            </div>
+          </div>
+          <div id="exampleGrid" class="example-grid"></div>
         </section>
       </main>
     </div>

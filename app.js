@@ -3,11 +3,13 @@ const DATA = window.CHARACTER_TABLES;
 const state = {
   selectedId: "c2v",
   search: "",
+  finiteOnly: false,
   inputs: {},
 };
 
 const $ = (id) => document.getElementById(id);
-const fmt = (value) => {
+
+function fmt(value) {
   if (value === null || value === undefined || value === "") return "";
   if (typeof value === "number") {
     const rounded = Math.round(value);
@@ -15,7 +17,7 @@ const fmt = (value) => {
     return String(Number(value.toFixed(4)));
   }
   return String(value);
-};
+}
 
 function selectedTable() {
   return DATA.tables.find((table) => table.id === state.selectedId) || DATA.tables[0];
@@ -27,8 +29,8 @@ function parseNumber(value, fallback = 0) {
 }
 
 function classAngle(label, token) {
-  const normalized = String(label).replace(/\s/g, "");
-  const match = normalized.match(new RegExp(`${token}(10|12|\\d)(\\d*)`));
+  const normalized = String(label).replace(/\s/g, "").replace(/\^/g, "");
+  const match = normalized.match(new RegExp(`${token}(\\d+)(\\d*)`));
   if (!match) return null;
   const n = Number(match[1]);
   const exponent = match[2] ? Number(match[2]) : 1;
@@ -55,9 +57,11 @@ function expression(parts) {
     .map((part) => {
       const count = Math.round(part.count * 1000) / 1000;
       if (Math.abs(count - 1) < 1e-8) return part.label;
+      if (Math.abs(count + 1) < 1e-8) return `-${part.label}`;
       return `${fmt(count)}${part.label}`;
     })
-    .join(" + ");
+    .join(" + ")
+    .replace(/\+ -/g, "- ");
 }
 
 function reduceRepresentation(table, gamma) {
@@ -86,14 +90,35 @@ function subtractMotions(reduced) {
   });
 }
 
-function renderGroups() {
+function solverKey(table, index, kind) {
+  return `${table.id}:${index}:${kind}`;
+}
+
+function classText(item) {
+  return `${item.size && item.size !== 1 ? item.size : ""}${item.label}`;
+}
+
+function filteredGroups() {
   const query = state.search.trim().toLowerCase();
-  const groups = DATA.tables.filter((table) => table.name.toLowerCase().includes(query));
-  $("groupList").innerHTML = groups
+  return DATA.tables.filter((table) => {
+    const matches = table.name.toLowerCase().includes(query);
+    return matches && (!state.finiteOnly || table.finite);
+  });
+}
+
+function switchTab(name) {
+  document.querySelectorAll(".tab").forEach((item) => item.classList.toggle("active", item.dataset.tab === name));
+  document.querySelectorAll(".panel").forEach((item) => item.classList.remove("active"));
+  $(`${name}Panel`).classList.add("active");
+}
+
+function renderGroups() {
+  $("groupList").innerHTML = filteredGroups()
     .map(
       (table) => `
-        <button class="group-button ${table.id === state.selectedId ? "active" : ""}" data-id="${table.id}">
-          ${table.name}
+        <button class="group-button ${table.id === state.selectedId ? "active" : ""}" data-id="${table.id}" type="button">
+          <span>${table.name}</span>
+          <small>${table.finite ? `h=${table.order}` : "连续/符号表"}</small>
         </button>
       `,
     )
@@ -114,7 +139,7 @@ function renderTable(table) {
     <thead>
       <tr>
         <th>不可约表示</th>
-        ${table.classes.map((item) => `<th>${item.size ? `${item.size}` : ""}${item.label}</th>`).join("")}
+        ${table.classes.map((item) => `<th>${classText(item)}</th>`).join("")}
         <th>基函数 / 坐标</th>
       </tr>
     </thead>
@@ -140,43 +165,39 @@ function renderActivity(table) {
   const card = (title, items, note) => `
     <div class="activity-card">
       <h4>${title}</h4>
-      <p>${items.length ? items.map((item) => `<span class="pill">${item}</span>`).join("") : "此表未列出对应基函数"}</p>
+      <p class="pill-row">${items.length ? items.map((item) => `<span class="pill">${item}</span>`).join("") : "表中未列出"}</p>
       <p>${note}</p>
     </div>
   `;
   $("activitySummary").innerHTML =
-    card("平动 / IR 候选", trans, "Γvib 中出现这些表示时，通常具有 IR 活性。") +
-    card("转动", rot, "从 Γ3N 约化结果中扣除这些表示得到 Γvib。") +
-    card("Raman 候选", raman, "Γvib 中出现这些二次函数表示时，具有 Raman 活性。");
-}
-
-function solverKey(table, index, kind) {
-  return `${table.id}:${index}:${kind}`;
+    card("平动 / IR 候选", trans, "Γvib 中出现这些表示时，对应振动通常 IR active。") +
+    card("转动", rot, "从 Γ3N 约化结果中扣除这些表示，得到 Γvib。") +
+    card("Raman 候选", raman, "Γvib 中出现这些二次函数表示时，对应振动 Raman active。");
 }
 
 function renderSolver(table) {
   $("finiteNotice").textContent = table.finite
     ? ""
-    : "这个点群含有连续/符号类，软件仍可查表，但数值约化计算只对有限且特征标为数值的点群启用。";
+    : "这个点群含连续或符号操作。可以查表理解对称性，但普通有限群的 1/h 约化计算不直接适用。";
   const rows = table.classes
     .map((item, index) => {
       const fixed = state.inputs[solverKey(table, index, "fixed")] ?? "";
-      const vector = state.inputs[solverKey(table, index, "vector")] ?? fmt(defaultVectorCharacter(item.label));
+      const vector = state.inputs[solverKey(table, index, "vector")] ?? fmt(defaultVectorCharacter(item.rawLabel || item.label));
       const gamma = state.inputs[solverKey(table, index, "gamma")] ?? "";
       const computed = gamma === "" ? parseNumber(fixed) * parseNumber(vector) : parseNumber(gamma);
       return `
         <div class="solver-row">
-          <div><strong>${item.size ? `${item.size}` : ""}${item.label}</strong></div>
-          <input inputmode="decimal" data-kind="fixed" data-index="${index}" value="${fixed}" placeholder="0" aria-label="未移动原子数">
-          <input inputmode="decimal" data-kind="vector" data-index="${index}" value="${vector}" aria-label="向量特征标">
-          <input inputmode="decimal" data-kind="gamma" data-index="${index}" value="${gamma}" placeholder="${fmt(computed)}" aria-label="Γ3N 特征标">
+          <div><strong>${classText(item)}</strong></div>
+          <label><span>未移动原子</span><input inputmode="decimal" data-kind="fixed" data-index="${index}" value="${fixed}" placeholder="0"></label>
+          <label><span>χ向量</span><input inputmode="decimal" data-kind="vector" data-index="${index}" value="${vector}"></label>
+          <label><span>Γ3N</span><input inputmode="decimal" data-kind="gamma" data-index="${index}" value="${gamma}" placeholder="${fmt(computed)}"></label>
         </div>
       `;
     })
     .join("");
   $("solverGrid").innerHTML = `
     <div class="solver-row header">
-      <div>对称操作类</div><div>未移动原子</div><div>χ向量</div><div>Γ3N</div>
+      <div>操作类</div><div>未移动原子</div><div>χ向量</div><div>Γ3N</div>
     </div>
     ${rows}
   `;
@@ -188,7 +209,7 @@ function currentGamma(table) {
     if (gammaValue !== undefined && gammaValue !== "") return parseNumber(gammaValue);
     const fixed = parseNumber(state.inputs[solverKey(table, index, "fixed")]);
     const vector = parseNumber(
-      state.inputs[solverKey(table, index, "vector")] ?? defaultVectorCharacter(item.label),
+      state.inputs[solverKey(table, index, "vector")] ?? defaultVectorCharacter(item.rawLabel || item.label),
     );
     return fixed * vector;
   });
@@ -196,7 +217,7 @@ function currentGamma(table) {
 
 function renderResult(table) {
   if (!table.finite) {
-    $("solverResult").innerHTML = `<div class="result-line"><strong>暂不支持数值约化</strong>请选择有限点群，例如 C2v、D3h、Oh。</div>`;
+    $("solverResult").innerHTML = `<div class="result-line"><strong>暂不做有限群约化</strong>请选择 C2v、C3v、D4h、Oh 等有限点群，或只把此表用于查基函数。</div>`;
     return;
   }
   const gamma = currentGamma(table);
@@ -205,18 +226,54 @@ function renderResult(table) {
   const ir = vib.filter((part) => part.count > 1e-8 && part.irrep.linear);
   const raman = vib.filter((part) => part.count > 1e-8 && part.irrep.quadratic);
   const gammaParts = gamma.map((value, index) => ({ label: table.classes[index].label, count: value }));
+  const nonInteger = reduced.some((part) => Math.abs(part.count - Math.round(part.count)) > 1e-7);
 
   $("solverResult").innerHTML = `
-    <div class="result-line"><strong>Γ3N 特征标</strong>${gammaParts.map((p) => `${p.label}: ${fmt(p.count)}`).join("，")}</div>
-    <div class="result-line"><strong>Γ3N 约化结果</strong>${expression(reduced)}</div>
-    <div class="result-line"><strong>扣除平动和转动后 Γvib</strong>${expression(vib)}</div>
-    <div class="result-line"><strong>IR 活性</strong>${ir.length ? expression(ir) : "无"}</div>
-    <div class="result-line"><strong>Raman 活性</strong>${raman.length ? expression(raman) : "无"}</div>
+    ${nonInteger ? `<div class="result-warning">约化结果出现非整数，通常说明点群、未移动原子数或列顺序有误。</div>` : ""}
+    <div class="result-line"><strong>Γ3N 特征标</strong>${gammaParts.map((p) => `${p.label}: ${fmt(p.count)}`).join("；")}</div>
+    <div class="result-line"><strong>Γ3N 约化</strong>${expression(reduced)}</div>
+    <div class="result-line"><strong>Γvib</strong>${expression(vib)}</div>
+    <div class="result-line"><strong>IR active</strong>${ir.length ? expression(ir) : "无"}</div>
+    <div class="result-line"><strong>Raman active</strong>${raman.length ? expression(raman) : "无"}</div>
   `;
 }
 
 function renderMethod() {
   $("methodSteps").innerHTML = DATA.workflow.map((step) => `<li>${step}</li>`).join("");
+}
+
+function renderGuide() {
+  $("decisionGuide").innerHTML = DATA.decisionGuide
+    .map((item) => `<article><h4>${item.title}</h4><p>${item.body}</p></article>`)
+    .join("");
+  $("pitfallList").innerHTML = DATA.pitfalls.map((item) => `<div class="pitfall">${item}</div>`).join("");
+}
+
+function loadExample(example) {
+  const table = DATA.tables.find((item) => item.id === example.group);
+  if (!table) return;
+  state.selectedId = table.id;
+  table.classes.forEach((_, index) => {
+    state.inputs[solverKey(table, index, "fixed")] = example.fixed[index] ?? "";
+    delete state.inputs[solverKey(table, index, "gamma")];
+  });
+  renderAll();
+  switchTab("solver");
+  renderResult(table);
+}
+
+function renderExamples() {
+  $("exampleGrid").innerHTML = DATA.examples
+    .map(
+      (example, index) => `
+        <article class="example-card">
+          <h4>${example.title}</h4>
+          <p>${example.note}</p>
+          <button class="primary-button" type="button" data-example="${index}">载入这个例题</button>
+        </article>
+      `,
+    )
+    .join("");
 }
 
 function renderAll() {
@@ -227,6 +284,8 @@ function renderAll() {
   renderActivity(table);
   renderSolver(table);
   renderMethod();
+  renderGuide();
+  renderExamples();
   $("solverResult").innerHTML = "";
 }
 
@@ -238,17 +297,26 @@ document.addEventListener("click", (event) => {
   }
 
   const tab = event.target.closest(".tab");
-  if (tab) {
-    document.querySelectorAll(".tab").forEach((item) => item.classList.remove("active"));
-    document.querySelectorAll(".panel").forEach((item) => item.classList.remove("active"));
-    tab.classList.add("active");
-    $(`${tab.dataset.tab}Panel`).classList.add("active");
-  }
+  if (tab) switchTab(tab.dataset.tab);
+
+  const exampleButton = event.target.closest("[data-example]");
+  if (exampleButton) loadExample(DATA.examples[Number(exampleButton.dataset.example)]);
 });
 
 $("groupSearch").addEventListener("input", (event) => {
   state.search = event.target.value;
   renderGroups();
+});
+
+$("finiteOnly").addEventListener("click", () => {
+  state.finiteOnly = !state.finiteOnly;
+  $("finiteOnly").setAttribute("aria-pressed", String(state.finiteOnly));
+  renderGroups();
+});
+
+$("clearInputs").addEventListener("click", () => {
+  state.inputs = {};
+  renderAll();
 });
 
 $("solverGrid").addEventListener("input", (event) => {

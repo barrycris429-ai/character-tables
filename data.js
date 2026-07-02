@@ -10,10 +10,12 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         }
       ],
@@ -30,7 +32,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "x, y, Rz",
-            "x2, y2, z2, xy"
+            "x^2, y^2, z^2, xy"
           ]
         },
         {
@@ -62,7 +64,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "x, y, Rz",
-            "x2, y2, z2, xy"
+            "x^2, y^2, z^2, xy"
           ],
           "linear": true,
           "rotational": true,
@@ -97,10 +99,12 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         }
       ],
@@ -117,7 +121,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rx, Ry, Rz",
-            "x2, y2, z2, xy, xz, yz"
+            "x^2, y^2, z^2, xy, xz, yz"
           ]
         },
         {
@@ -148,7 +152,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rx, Ry, Rz",
-            "x2, y2, z2, xy, xz, yz"
+            "x^2, y^2, z^2, xy, xz, yz"
           ],
           "linear": false,
           "rotational": true,
@@ -182,6 +186,7 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         }
       ],
@@ -222,10 +227,12 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         }
       ],
@@ -242,7 +249,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2, y2, z2, xy"
+            "x^2, y^2, z^2, xy"
           ]
         },
         {
@@ -274,7 +281,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2, y2, z2, xy"
+            "x^2, y^2, z^2, xy"
           ],
           "linear": true,
           "rotational": true,
@@ -309,14 +316,17 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C3",
+          "rawLabel": "C3",
           "size": 1
         },
         {
-          "label": "C32",
+          "label": "C3^2",
+          "rawLabel": "C3^2",
           "size": 1
         }
       ],
@@ -335,7 +345,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -366,7 +376,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y), (Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ]
         },
         {
@@ -399,7 +409,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": true,
@@ -433,18 +443,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C4",
+          "rawLabel": "C4",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "C43",
+          "label": "C4^3",
+          "rawLabel": "C4^3",
           "size": 1
         }
       ],
@@ -465,7 +479,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -483,7 +497,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2, xy"
+            "x^2 - y^2, xy"
           ]
         },
         {
@@ -555,7 +569,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": true,
@@ -576,7 +590,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2, xy"
+            "x^2 - y^2, xy"
           ],
           "linear": false,
           "rotational": false,
@@ -612,22 +626,27 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C5",
+          "rawLabel": "C5",
           "size": 1
         },
         {
-          "label": "C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 1
         },
         {
-          "label": "C53",
+          "label": "C5^3",
+          "rawLabel": "C5^3",
           "size": 1
         },
         {
-          "label": "C54",
+          "label": "C5^4",
+          "rawLabel": "C5^4",
           "size": 1
         }
       ],
@@ -650,7 +669,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -745,7 +764,7 @@ window.CHARACTER_TABLES = {
             "ε2*"
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -786,7 +805,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": true,
@@ -845,26 +864,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C6",
+          "rawLabel": "C6",
           "size": 1
         },
         {
           "label": "C3",
+          "rawLabel": "C3",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "C32",
+          "label": "C3^2",
+          "rawLabel": "C3^2",
           "size": 1
         },
         {
-          "label": "C65",
+          "label": "C6^5",
+          "rawLabel": "C6^5",
           "size": 1
         }
       ],
@@ -889,7 +914,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -1014,7 +1039,7 @@ window.CHARACTER_TABLES = {
             "-ε"
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -1059,7 +1084,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": true,
@@ -1145,30 +1170,37 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C7",
+          "rawLabel": "C7",
           "size": 1
         },
         {
-          "label": "C72",
+          "label": "C7^2",
+          "rawLabel": "C7^2",
           "size": 1
         },
         {
-          "label": "C73",
+          "label": "C7^3",
+          "rawLabel": "C7^3",
           "size": 1
         },
         {
-          "label": "C74",
+          "label": "C7^4",
+          "rawLabel": "C7^4",
           "size": 1
         },
         {
-          "label": "C75",
+          "label": "C7^5",
+          "rawLabel": "C7^5",
           "size": 1
         },
         {
-          "label": "C76",
+          "label": "C7^6",
+          "rawLabel": "C7^6",
           "size": 1
         }
       ],
@@ -1195,7 +1227,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -1310,7 +1342,7 @@ window.CHARACTER_TABLES = {
             "ε2*"
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -1425,7 +1457,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": true,
@@ -1517,34 +1549,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C8",
+          "rawLabel": "C8",
           "size": 1
         },
         {
           "label": "C4",
+          "rawLabel": "C4",
           "size": 1
         },
         {
-          "label": "C83",
+          "label": "C8^3",
+          "rawLabel": "C8^3",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "C85",
+          "label": "C8^5",
+          "rawLabel": "C8^5",
           "size": 1
         },
         {
-          "label": "C43",
+          "label": "C4^3",
+          "rawLabel": "C4^3",
           "size": 1
         },
         {
-          "label": "C87",
+          "label": "C8^7",
+          "rawLabel": "C8^7",
           "size": 1
         }
       ],
@@ -1573,7 +1613,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -1722,7 +1762,7 @@ window.CHARACTER_TABLES = {
             "-i"
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -1847,7 +1887,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z, Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": true,
@@ -1972,18 +2012,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C2(z)",
+          "rawLabel": "C2(z)",
           "size": 1
         },
         {
           "label": "C2(y)",
+          "rawLabel": "C2(y)",
           "size": 1
         },
         {
           "label": "C2(x)",
+          "rawLabel": "C2(x)",
           "size": 1
         }
       ],
@@ -2003,7 +2047,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2, y2, z2"
+            "x^2, y^2, z^2"
           ]
         },
         {
@@ -2080,7 +2124,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2, y2, z2"
+            "x^2, y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -2163,14 +2207,17 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
-          "label": "3C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 3
         }
       ],
@@ -2188,7 +2235,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -2221,7 +2268,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y), (Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ]
         }
       ],
@@ -2239,7 +2286,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -2278,7 +2325,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y), (Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ],
           "linear": true,
           "rotational": true,
@@ -2295,22 +2342,27 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C4",
+          "label": "C4",
+          "rawLabel": "C4",
           "size": 2
         },
         {
-          "label": "C2(=C42)",
+          "label": "C2(=C4^2)",
+          "rawLabel": "C2(=C4^2)",
           "size": 1
         },
         {
-          "label": "2C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 2
         },
         {
-          "label": "2C2''",
+          "label": "C2''",
+          "rawLabel": "C2''",
           "size": 2
         }
       ],
@@ -2332,7 +2384,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -2372,7 +2424,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ]
         },
         {
@@ -2435,7 +2487,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -2481,7 +2533,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ],
           "linear": false,
           "rotational": false,
@@ -2545,18 +2597,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C5",
+          "label": "C5",
+          "rawLabel": "C5",
           "size": 2
         },
         {
-          "label": "2C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 2
         },
         {
-          "label": "5C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 5
         }
       ],
@@ -2576,7 +2632,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -2663,7 +2719,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         }
       ],
@@ -2683,7 +2739,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -2759,26 +2815,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C6",
+          "label": "C6",
+          "rawLabel": "C6",
           "size": 2
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "3C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 3
         },
         {
-          "label": "3C2''",
+          "label": "C2''",
+          "rawLabel": "C2''",
           "size": 3
         }
       ],
@@ -2802,7 +2864,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -2909,7 +2971,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         }
       ],
@@ -2933,7 +2995,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -3055,7 +3117,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -3072,18 +3134,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         }
       ],
@@ -3104,7 +3170,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2, y2, z2, xy"
+            "x^2, y^2, z^2, xy"
           ]
         },
         {
@@ -3180,7 +3246,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2, y2, z2, xy"
+            "x^2, y^2, z^2, xy"
           ],
           "linear": false,
           "rotational": true,
@@ -3261,26 +3327,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C3",
+          "rawLabel": "C3",
           "size": 1
         },
         {
-          "label": "C32",
+          "label": "C3^2",
+          "rawLabel": "C3^2",
           "size": 1
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
           "label": "S3",
+          "rawLabel": "S3",
           "size": 1
         },
         {
-          "label": "S35",
+          "label": "S3^5",
+          "rawLabel": "S3^5",
           "size": 1
         }
       ],
@@ -3305,7 +3377,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -3348,7 +3420,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y)",
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -3478,7 +3550,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": true,
@@ -3566,34 +3638,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C4",
+          "rawLabel": "C4",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "C43",
+          "label": "C4^3",
+          "rawLabel": "C4^3",
           "size": 1
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "S43",
+          "label": "S4^3",
+          "rawLabel": "S4^3",
           "size": 1
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
           "label": "S4",
+          "rawLabel": "S4",
           "size": 1
         }
       ],
@@ -3622,7 +3702,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -3648,7 +3728,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2, xy"
+            "x^2 - y^2, xy"
           ]
         },
         {
@@ -3876,7 +3956,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": true,
@@ -3905,7 +3985,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2, xy"
+            "x^2 - y^2, xy"
           ],
           "linear": false,
           "rotational": false,
@@ -4032,42 +4112,52 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C5",
+          "rawLabel": "C5",
           "size": 1
         },
         {
-          "label": "C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 1
         },
         {
-          "label": "C53",
+          "label": "C5^3",
+          "rawLabel": "C5^3",
           "size": 1
         },
         {
-          "label": "C54",
+          "label": "C5^4",
+          "rawLabel": "C5^4",
           "size": 1
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
           "label": "S5",
+          "rawLabel": "S5",
           "size": 1
         },
         {
-          "label": "S57",
+          "label": "S5^7",
+          "rawLabel": "S5^7",
           "size": 1
         },
         {
-          "label": "S53",
+          "label": "S5^3",
+          "rawLabel": "S5^3",
           "size": 1
         },
         {
-          "label": "S59",
+          "label": "S5^9",
+          "rawLabel": "S5^9",
           "size": 1
         }
       ],
@@ -4100,7 +4190,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -4244,7 +4334,7 @@ window.CHARACTER_TABLES = {
             "ε2*"
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -4506,7 +4596,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": true,
@@ -4680,50 +4770,62 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C6",
+          "rawLabel": "C6",
           "size": 1
         },
         {
           "label": "C3",
+          "rawLabel": "C3",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "C32",
+          "label": "C3^2",
+          "rawLabel": "C3^2",
           "size": 1
         },
         {
-          "label": "C65",
+          "label": "C6^5",
+          "rawLabel": "C6^5",
           "size": 1
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "S35",
+          "label": "S3^5",
+          "rawLabel": "S3^5",
           "size": 1
         },
         {
-          "label": "S65",
+          "label": "S6^5",
+          "rawLabel": "S6^5",
           "size": 1
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
           "label": "S6",
+          "rawLabel": "S6",
           "size": 1
         },
         {
           "label": "S3",
+          "rawLabel": "S3",
           "size": 1
         }
       ],
@@ -4760,7 +4862,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -4957,7 +5059,7 @@ window.CHARACTER_TABLES = {
             "-ε"
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -5286,7 +5388,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": true,
@@ -5550,18 +5652,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
           "label": "σv(xz)",
+          "rawLabel": "σv(xz)",
           "size": 1
         },
         {
           "label": "σv'(yz)",
+          "rawLabel": "σv'(yz)",
           "size": 1
         }
       ],
@@ -5582,7 +5688,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2, y2, z2"
+            "x^2, y^2, z^2"
           ]
         },
         {
@@ -5660,7 +5766,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2, y2, z2"
+            "x^2, y^2, z^2"
           ],
           "linear": true,
           "rotational": false,
@@ -5743,14 +5849,17 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
-          "label": "3σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 3
         }
       ],
@@ -5769,7 +5878,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -5802,7 +5911,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y), (Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ]
         }
       ],
@@ -5821,7 +5930,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": false,
@@ -5860,7 +5969,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y), (Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ],
           "linear": true,
           "rotational": true,
@@ -5877,22 +5986,27 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C4",
+          "label": "C4",
+          "rawLabel": "C4",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "2σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 2
         },
         {
-          "label": "2σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 2
         }
       ],
@@ -5915,7 +6029,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -5955,7 +6069,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ]
         },
         {
@@ -6019,7 +6133,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": false,
@@ -6065,7 +6179,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ],
           "linear": false,
           "rotational": false,
@@ -6129,18 +6243,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C5",
+          "label": "C5",
+          "rawLabel": "C5",
           "size": 2
         },
         {
-          "label": "2C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 2
         },
         {
-          "label": "5σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 5
         }
       ],
@@ -6161,7 +6279,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -6248,7 +6366,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         }
       ],
@@ -6269,7 +6387,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": false,
@@ -6345,26 +6463,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C6",
+          "label": "C6",
+          "rawLabel": "C6",
           "size": 2
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "3σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 3
         },
         {
-          "label": "3σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 3
         }
       ],
@@ -6389,7 +6513,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -6496,7 +6620,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         }
       ],
@@ -6521,7 +6645,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": true,
           "rotational": false,
@@ -6643,7 +6767,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -6660,26 +6784,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": "…",
+          "rawLabel": "…",
           "size": null
         },
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": "z",
+          "rawLabel": "z",
           "size": null
         },
         {
-          "label": "x2 +  y2, z2",
+          "label": "x^2 +  y^2, z^2",
+          "rawLabel": "x^2 +  y^2, z^2",
           "size": null
         }
       ],
@@ -6740,7 +6870,7 @@ window.CHARACTER_TABLES = {
             "…",
             0,
             null,
-            "(x2 -  y2, xy)"
+            "(x^2 -  y^2, xy)"
           ],
           "basis": []
         },
@@ -6796,22 +6926,27 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2S4",
+          "label": "S4",
+          "rawLabel": "S4",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "2C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 2
         },
         {
-          "label": "2σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 2
         }
       ],
@@ -6833,7 +6968,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -6873,7 +7008,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ]
         },
         {
@@ -6937,7 +7072,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -6983,7 +7118,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ],
           "linear": false,
           "rotational": false,
@@ -7048,26 +7183,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
           "label": "3C2",
+          "rawLabel": "3C2",
           "size": 2
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
           "label": "2S6",
+          "rawLabel": "2S6",
           "size": 3
         },
         {
-          "label": "3σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 3
         }
       ],
@@ -7091,7 +7232,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -7136,7 +7277,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ]
         },
         {
@@ -7224,7 +7365,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -7275,7 +7416,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ],
           "linear": false,
           "rotational": true,
@@ -7365,30 +7506,37 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2S8",
+          "label": "S8",
+          "rawLabel": "S8",
           "size": 2
         },
         {
-          "label": "2C4",
+          "label": "C4",
+          "rawLabel": "C4",
           "size": 2
         },
         {
-          "label": "2S83",
+          "label": "S8^3",
+          "rawLabel": "S8^3",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "4C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 4
         },
         {
-          "label": "4σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 4
         }
       ],
@@ -7414,7 +7562,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -7554,7 +7702,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -7627,7 +7775,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -7758,7 +7906,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -7800,34 +7948,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C5",
+          "label": "C5",
+          "rawLabel": "C5",
           "size": 2
         },
         {
-          "label": "2C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 2
         },
         {
-          "label": "5C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 5
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "2S103",
+          "label": "S10^3",
+          "rawLabel": "S10^3",
           "size": 2
         },
         {
-          "label": "2S10",
+          "label": "S1^0",
+          "rawLabel": "S1^0",
           "size": 2
         },
         {
-          "label": "5σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 5
         }
       ],
@@ -7855,7 +8011,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -7982,7 +8138,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -8158,7 +8314,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -8368,38 +8524,47 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2S12",
+          "label": "S1^2",
+          "rawLabel": "S1^2",
           "size": 2
         },
         {
-          "label": "2C6",
+          "label": "C6",
+          "rawLabel": "C6",
           "size": 2
         },
         {
-          "label": "2S4",
+          "label": "S4",
+          "rawLabel": "S4",
           "size": 2
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
-          "label": "2S125",
+          "label": "S12^5",
+          "rawLabel": "S12^5",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "6C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 6
         },
         {
-          "label": "6σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 6
         }
       ],
@@ -8429,7 +8594,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -8593,7 +8758,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -8730,7 +8895,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -8881,7 +9046,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -8985,34 +9150,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C2(z)",
+          "rawLabel": "C2(z)",
           "size": 1
         },
         {
           "label": "C2(y)",
+          "rawLabel": "C2(y)",
           "size": 1
         },
         {
           "label": "C2(x)",
+          "rawLabel": "C2(x)",
           "size": 1
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
           "label": "σ(xy)",
+          "rawLabel": "σ(xy)",
           "size": 1
         },
         {
           "label": "σ(xz)",
+          "rawLabel": "σ(xz)",
           "size": 1
         },
         {
           "label": "σ(yz)",
+          "rawLabel": "σ(yz)",
           "size": 1
         }
       ],
@@ -9040,7 +9213,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2, y2, z2"
+            "x^2, y^2, z^2"
           ]
         },
         {
@@ -9251,7 +9424,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2, y2, z2"
+            "x^2, y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -9472,26 +9645,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
-          "label": "3C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 3
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
-          "label": "2S3",
+          "label": "S3",
+          "rawLabel": "S3",
           "size": 2
         },
         {
-          "label": "3σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 3
         }
       ],
@@ -9515,7 +9694,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -9560,7 +9739,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y)",
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -9649,7 +9828,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -9700,7 +9879,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(x, y)",
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ],
           "linear": true,
           "rotational": false,
@@ -9791,42 +9970,52 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C4",
+          "label": "C4",
+          "rawLabel": "C4",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "2C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 2
         },
         {
-          "label": "2C2''",
+          "label": "C2''",
+          "rawLabel": "C2''",
           "size": 2
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "2S4",
+          "label": "S4",
+          "rawLabel": "S4",
           "size": 2
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
-          "label": "2σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 2
         },
         {
-          "label": "2σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 2
         }
       ],
@@ -9858,7 +10047,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -9918,7 +10107,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ]
         },
         {
@@ -10155,7 +10344,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -10221,7 +10410,7 @@ window.CHARACTER_TABLES = {
             -1
           ],
           "basis": [
-            "x2 - y2"
+            "x^2 - y^2"
           ],
           "linear": false,
           "rotational": false,
@@ -10464,34 +10653,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C5",
+          "label": "C5",
+          "rawLabel": "C5",
           "size": 2
         },
         {
-          "label": "2C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 2
         },
         {
-          "label": "5C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 5
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
-          "label": "2S5",
+          "label": "S5",
+          "rawLabel": "S5",
           "size": 2
         },
         {
-          "label": "2S52",
+          "label": "S5^2",
+          "rawLabel": "S5^2",
           "size": 2
         },
         {
-          "label": "5σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 5
         }
       ],
@@ -10519,7 +10716,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -10645,7 +10842,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -10822,7 +11019,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -11032,50 +11229,62 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C6",
+          "label": "C6",
+          "rawLabel": "C6",
           "size": 2
         },
         {
-          "label": "2C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "3C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 3
         },
         {
-          "label": "3C2''",
+          "label": "C2''",
+          "rawLabel": "C2''",
           "size": 3
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "2S3",
+          "label": "S3",
+          "rawLabel": "S3",
           "size": 2
         },
         {
-          "label": "2S6",
+          "label": "S6",
+          "rawLabel": "S6",
           "size": 2
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
-          "label": "3σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 3
         },
         {
-          "label": "3σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 3
         }
       ],
@@ -11111,7 +11320,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -11278,7 +11487,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -11510,7 +11719,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -11692,7 +11901,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -11923,58 +12132,72 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "2C8",
+          "label": "C8",
+          "rawLabel": "C8",
           "size": 2
         },
         {
-          "label": "2C83",
+          "label": "C8^3",
+          "rawLabel": "C8^3",
           "size": 2
         },
         {
-          "label": "2C4",
+          "label": "C4",
+          "rawLabel": "C4",
           "size": 2
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "4C2'",
+          "label": "C2'",
+          "rawLabel": "C2'",
           "size": 4
         },
         {
-          "label": "4C2''",
+          "label": "C2''",
+          "rawLabel": "C2''",
           "size": 4
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "2S83",
+          "label": "S8^3",
+          "rawLabel": "S8^3",
           "size": 2
         },
         {
-          "label": "2S8",
+          "label": "S8",
+          "rawLabel": "S8",
           "size": 2
         },
         {
-          "label": "2S4",
+          "label": "S4",
+          "rawLabel": "S4",
           "size": 2
         },
         {
           "label": "σh",
+          "rawLabel": "σh",
           "size": 1
         },
         {
-          "label": "4σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 4
         },
         {
-          "label": "4σv",
+          "label": "σv",
+          "rawLabel": "σv",
           "size": 4
         }
       ],
@@ -12014,7 +12237,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -12237,7 +12460,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -12677,7 +12900,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -12876,7 +13099,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -13207,34 +13430,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": "…",
+          "rawLabel": "…",
           "size": null
         },
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         },
         {
           "label": "…",
+          "rawLabel": "…",
           "size": null
         },
         {
           "label": 1,
+          "rawLabel": 1,
           "size": null
         }
       ],
@@ -13315,7 +13546,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(x2 -  y2, xy)"
+            "(x^2 -  y^2, xy)"
           ]
         },
         {
@@ -13478,18 +13709,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "S4",
+          "rawLabel": "S4",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "S43",
+          "label": "S4^3",
+          "rawLabel": "S4^3",
           "size": 1
         }
       ],
@@ -13510,7 +13745,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -13529,7 +13764,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 - y2, xy"
+            "x^2 - y^2, xy"
           ]
         },
         {
@@ -13601,7 +13836,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": true,
@@ -13623,7 +13858,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "z",
-            "x2 - y2, xy"
+            "x^2 - y^2, xy"
           ],
           "linear": true,
           "rotational": false,
@@ -13659,26 +13894,32 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "C3",
+          "rawLabel": "C3",
           "size": 1
         },
         {
-          "label": "C32",
+          "label": "C3^2",
+          "rawLabel": "C3^2",
           "size": 1
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "S65",
+          "label": "S6^5",
+          "rawLabel": "S6^5",
           "size": 1
         },
         {
           "label": "S6",
+          "rawLabel": "S6",
           "size": 1
         }
       ],
@@ -13703,7 +13944,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -13746,7 +13987,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "(Rx, Ry)",
-            "(x2 - y2, xy), (xz, yz)"
+            "(x^2 - y^2, xy), (xz, yz)"
           ]
         },
         {
@@ -13875,7 +14116,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": true,
@@ -13963,34 +14204,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
           "label": "S8",
+          "rawLabel": "S8",
           "size": 1
         },
         {
           "label": "C4",
+          "rawLabel": "C4",
           "size": 1
         },
         {
-          "label": "S83",
+          "label": "S8^3",
+          "rawLabel": "S8^3",
           "size": 1
         },
         {
           "label": "C2",
+          "rawLabel": "C2",
           "size": 1
         },
         {
-          "label": "S85",
+          "label": "S8^5",
+          "rawLabel": "S8^5",
           "size": 1
         },
         {
-          "label": "C43",
+          "label": "C4^3",
+          "rawLabel": "C4^3",
           "size": 1
         },
         {
-          "label": "S87",
+          "label": "S8^7",
+          "rawLabel": "S8^7",
           "size": 1
         }
       ],
@@ -14019,7 +14268,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ]
         },
         {
@@ -14170,7 +14419,7 @@ window.CHARACTER_TABLES = {
             "-i"
           ],
           "basis": [
-            "(x2 - y2, xy)"
+            "(x^2 - y^2, xy)"
           ]
         },
         {
@@ -14298,7 +14547,7 @@ window.CHARACTER_TABLES = {
           ],
           "basis": [
             "Rz",
-            "x2 + y2, z2"
+            "x^2 + y^2, z^2"
           ],
           "linear": false,
           "rotational": true,
@@ -14425,18 +14674,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "4C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 4
         },
         {
-          "label": "4C32",
+          "label": "C3^2",
+          "rawLabel": "C3^2",
           "size": 4
         },
         {
-          "label": "3C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 3
         }
       ],
@@ -14456,7 +14709,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ]
         },
         {
@@ -14490,7 +14743,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ]
         },
         {
@@ -14545,7 +14798,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -14603,34 +14856,42 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "4C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 4
         },
         {
-          "label": "4C32",
+          "label": "C3^2",
+          "rawLabel": "C3^2",
           "size": 4
         },
         {
-          "label": "3C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 3
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "4S65",
+          "label": "S6^5",
+          "rawLabel": "S6^5",
           "size": 4
         },
         {
-          "label": "4S6",
+          "label": "S6",
+          "rawLabel": "S6",
           "size": 4
         },
         {
-          "label": "3σh",
+          "label": "σh",
+          "rawLabel": "σh",
           "size": 3
         }
       ],
@@ -14658,7 +14919,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ]
         },
         {
@@ -14708,7 +14969,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ]
         },
         {
@@ -14909,7 +15170,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -15066,22 +15327,27 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "8C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 8
         },
         {
-          "label": "3C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 3
         },
         {
-          "label": "6S4",
+          "label": "S4",
+          "rawLabel": "S4",
           "size": 6
         },
         {
-          "label": "6σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 6
         }
       ],
@@ -15103,7 +15369,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ]
         },
         {
@@ -15141,7 +15407,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ]
         },
         {
@@ -15204,7 +15470,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -15248,7 +15514,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ],
           "linear": false,
           "rotational": false,
@@ -15312,22 +15578,27 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "8C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 8
         },
         {
-          "label": "3C2(=C42)",
+          "label": "C2(=C4^2)",
+          "rawLabel": "C2(=C4^2)",
           "size": 3
         },
         {
-          "label": "6C4",
+          "label": "C4",
+          "rawLabel": "C4",
           "size": 6
         },
         {
-          "label": "6C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 6
         }
       ],
@@ -15349,7 +15620,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ]
         },
         {
@@ -15387,7 +15658,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ]
         },
         {
@@ -15449,7 +15720,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -15493,7 +15764,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ],
           "linear": false,
           "rotational": false,
@@ -15556,42 +15827,52 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "8C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 8
         },
         {
-          "label": "6C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 6
         },
         {
-          "label": "6C4",
+          "label": "C4",
+          "rawLabel": "C4",
           "size": 6
         },
         {
-          "label": "3C2(=C42)",
+          "label": "C2(=C4^2)",
+          "rawLabel": "C2(=C4^2)",
           "size": 3
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "6S4",
+          "label": "S4",
+          "rawLabel": "S4",
           "size": 6
         },
         {
-          "label": "8S6",
+          "label": "S6",
+          "rawLabel": "S6",
           "size": 8
         },
         {
-          "label": "3σh",
+          "label": "σh",
+          "rawLabel": "σh",
           "size": 3
         },
         {
-          "label": "6σd",
+          "label": "σd",
+          "rawLabel": "σd",
           "size": 6
         }
       ],
@@ -15623,7 +15904,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ]
         },
         {
@@ -15681,7 +15962,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ]
         },
         {
@@ -15915,7 +16196,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -15979,7 +16260,7 @@ window.CHARACTER_TABLES = {
             0
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2)"
           ],
           "linear": false,
           "rotational": false,
@@ -16219,22 +16500,27 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "12C5",
+          "label": "C5",
+          "rawLabel": "C5",
           "size": 12
         },
         {
-          "label": "12C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 12
         },
         {
-          "label": "20C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 20
         },
         {
-          "label": "15C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 15
         }
       ],
@@ -16256,7 +16542,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ]
         },
         {
@@ -16281,15 +16567,15 @@ window.CHARACTER_TABLES = {
           "label": "T1",
           "characters": [
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1
           ],
           "displayCharacters": [
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1
           ],
@@ -16319,15 +16605,15 @@ window.CHARACTER_TABLES = {
           "label": "T2",
           "characters": [
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1
           ],
           "displayCharacters": [
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1
           ],
@@ -16368,7 +16654,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2, xz, yz, xy)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2, xz, yz, xy)"
           ]
         }
       ],
@@ -16390,7 +16676,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -16476,7 +16762,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2, xz, yz, xy)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2, xz, yz, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -16493,42 +16779,52 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": 1
         },
         {
-          "label": "12C5",
+          "label": "C5",
+          "rawLabel": "C5",
           "size": 12
         },
         {
-          "label": "12C52",
+          "label": "C5^2",
+          "rawLabel": "C5^2",
           "size": 12
         },
         {
-          "label": "20C3",
+          "label": "C3",
+          "rawLabel": "C3",
           "size": 20
         },
         {
-          "label": "15C2",
+          "label": "C2",
+          "rawLabel": "C2",
           "size": 15
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": 1
         },
         {
-          "label": "12S10",
+          "label": "S1^0",
+          "rawLabel": "S1^0",
           "size": 12
         },
         {
-          "label": "12S103",
+          "label": "S10^3",
+          "rawLabel": "S10^3",
           "size": 12
         },
         {
-          "label": "20S6",
+          "label": "S6",
+          "rawLabel": "S6",
           "size": 20
         },
         {
-          "label": "15σ",
+          "label": "σ",
+          "rawLabel": "σ",
           "size": 15
         }
       ],
@@ -16560,7 +16856,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ]
         },
         {
@@ -16595,25 +16891,25 @@ window.CHARACTER_TABLES = {
           "label": "T1g",
           "characters": [
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1,
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1
           ],
           "displayCharacters": [
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1,
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1
           ],
@@ -16653,25 +16949,25 @@ window.CHARACTER_TABLES = {
           "label": "T2g",
           "characters": [
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1,
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1
           ],
           "displayCharacters": [
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1,
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1
           ],
@@ -16732,7 +17028,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2, xz, yz, xy)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2, xz, yz, xy)"
           ]
         },
         {
@@ -16795,25 +17091,25 @@ window.CHARACTER_TABLES = {
           "label": "T1u",
           "characters": [
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1,
             -3,
-            "-½(1-√5)",
-            "-½(1+√5)",
+            "-1/2(1-√5)",
+            "-1/2(1+√5)",
             0,
             1
           ],
           "displayCharacters": [
             3,
-            "½(1+√5)",
-            "½(1-√5)",
+            "1/2(1+√5)",
+            "1/2(1-√5)",
             0,
             -1,
             -3,
-            "-½(1-√5)",
-            "-½(1+√5)",
+            "-1/2(1-√5)",
+            "-1/2(1+√5)",
             0,
             1
           ],
@@ -16853,25 +17149,25 @@ window.CHARACTER_TABLES = {
           "label": "T2u",
           "characters": [
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1,
             -3,
-            "-½(1+√5)",
-            "-½(1-√5)",
+            "-1/2(1+√5)",
+            "-1/2(1-√5)",
             0,
             1
           ],
           "displayCharacters": [
             3,
-            "½(1-√5)",
-            "½(1+√5)",
+            "1/2(1-√5)",
+            "1/2(1+√5)",
             0,
             -1,
             -3,
-            "-½(1+√5)",
-            "-½(1-√5)",
+            "-1/2(1+√5)",
+            "-1/2(1-√5)",
             0,
             1
           ],
@@ -16962,7 +17258,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 + y2 + z2"
+            "x^2 + y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -17088,7 +17384,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "(2z2 - x2 - y2, x2 - y2, xz, yz, xy)"
+            "(2z^2 - x^2 - y^2, x^2 - y^2, xz, yz, xy)"
           ],
           "linear": false,
           "rotational": false,
@@ -17260,10 +17556,12 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": null
         },
         {
           "label": "∞C∞Φ",
+          "rawLabel": "∞C∞Φ",
           "size": null
         }
       ],
@@ -17279,7 +17577,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 +  y2 + z2"
+            "x^2 +  y^2 + z^2"
           ]
         },
         {
@@ -17307,7 +17605,7 @@ window.CHARACTER_TABLES = {
             "1 + 2 cos Φ + 2 cos 2Φ"
           ],
           "basis": [
-            "(x2 +  y2 - 2z2, x2 -  y2, xy, xz, yz)"
+            "(x^2 +  y^2 - 2z^2, x^2 -  y^2, xy, xz, yz)"
           ]
         },
         {
@@ -17347,7 +17645,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 +  y2 + z2"
+            "x^2 +  y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -17364,18 +17662,22 @@ window.CHARACTER_TABLES = {
       "classes": [
         {
           "label": "E",
+          "rawLabel": "E",
           "size": null
         },
         {
           "label": "∞C∞Φ",
+          "rawLabel": "∞C∞Φ",
           "size": null
         },
         {
           "label": "i",
+          "rawLabel": "i",
           "size": null
         },
         {
           "label": "∞S∞Φ",
+          "rawLabel": "∞S∞Φ",
           "size": null
         }
       ],
@@ -17395,7 +17697,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 +  y2 + z2"
+            "x^2 +  y^2 + z^2"
           ]
         },
         {
@@ -17431,7 +17733,7 @@ window.CHARACTER_TABLES = {
             "1 - 2 cos Φ + 2 cos 2Φ"
           ],
           "basis": [
-            "(x2 +  y2 - 2z2, x2 -  y2, xy, xz, yz)"
+            "(x^2 +  y^2 - 2z^2, x^2 -  y^2, xy, xz, yz)"
           ]
         },
         {
@@ -17565,7 +17867,7 @@ window.CHARACTER_TABLES = {
             1
           ],
           "basis": [
-            "x2 +  y2 + z2"
+            "x^2 +  y^2 + z^2"
           ],
           "linear": false,
           "rotational": false,
@@ -17594,11 +17896,80 @@ window.CHARACTER_TABLES = {
     }
   ],
   "workflow": [
-    "确定点群，并列出每一类对称操作。",
-    "对每类操作数出不移动的原子数：只有操作后仍留在原位置的原子贡献特征标。",
-    "把未移动原子数乘以三维位移向量的特征标，得到 Γ3N。",
-    "用约化公式 ai = (1/h) Σ nR χΓ(R) χi(R) 分解为不可约表示。",
+    "确定点群，并把每一类对称操作按 character table 的列顺序列出来。",
+    "对每一类操作数未移动原子数：只有操作后仍在原位置的原子才贡献 Γ3N。",
+    "未移动原子数乘以三维位移向量的特征标，得到 Γ3N 的每一列。",
+    "用 ai = (1/h) Σ nR χΓ(R) χi(R) 将 Γ3N 约化为不可约表示。",
     "从 Γ3N 中扣除平动 Γtrans 和转动 Γrot，得到 Γvib。",
-    "含 x/y/z 的不可约表示为 IR 活性；含二次函数的不可约表示为 Raman 活性。"
+    "Γvib 中含 x/y/z 对应的不可约表示为 IR active；含二次函数的不可约表示为 Raman active。"
+  ],
+  "decisionGuide": [
+    {
+      "title": "线性分子",
+      "body": "有无穷多 C∞ 操作。异核线性常见 C∞v，同核且有反心常见 D∞h；有限群约化公式不直接适用。"
+    },
+    {
+      "title": "高对称",
+      "body": "四面体、八面体、二十面体优先检查 Td、Oh、Ih；这些通常比 Cn/Dn 系列更合适。"
+    },
+    {
+      "title": "主轴 Cn",
+      "body": "先找最高阶旋转轴 Cn，它决定 Cn、Cnv、Cnh、Dn、Dnh、Dnd 等分支的 n。"
+    },
+    {
+      "title": "垂直 C2 轴",
+      "body": "若存在 n 条垂直于主轴的 C2 轴，通常进入 Dn 系列；若没有，多半留在 Cn 系列。"
+    },
+    {
+      "title": "镜面与反心",
+      "body": "σh 指垂直主轴的镜面，σv/σd 指包含主轴的镜面；i 是反演中心。不要把 σh 和 σv 混用。"
+    },
+    {
+      "title": "最低对称",
+      "body": "只有 E 是 C1；只有一个镜面是 Cs；只有反演中心是 Ci。"
+    }
+  ],
+  "pitfalls": [
+    "约化时必须乘以每一类操作的个数 nR，不能只把列相加。",
+    "Γ3N 不是原子总数乘 3 后到处填同一个数；每一列都要重新数未移动原子。",
+    "被操作移动到等价位置的原子贡献 0；只有留在原位置的原子贡献向量特征标。",
+    "扣除平动和转动只能从 Γ3N 约化后的结果中扣，不能从原始特征标里随手减。",
+    "IR active 看 x/y/z，Raman active 看 x^2、y^2、z^2、xy、xz、yz。",
+    "线性点群 C∞v/D∞h 的表可查，但普通有限群的 1/h 约化公式不能直接套用。"
+  ],
+  "examples": [
+    {
+      "title": "H2O, C2v",
+      "group": "c2v",
+      "fixed": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "note": "取分子在 yz 平面、z 为 C2 轴：Γvib = 2A1 + B2，A1 与 B2 都 IR/Raman active。"
+    },
+    {
+      "title": "NH3, C3v",
+      "group": "c3v",
+      "fixed": [
+        4,
+        1,
+        2
+      ],
+      "note": "三角锥：Γvib = 2A1 + 2E，A1 与 E 都 IR/Raman active。"
+    },
+    {
+      "title": "XeOF4, C4v",
+      "group": "c4v",
+      "fixed": [
+        6,
+        2,
+        2,
+        4,
+        2
+      ],
+      "note": "Lecture 5 类型的 AX4O 例题：用预设先看流程，再按你的坐标选择检查每个镜面的未移动原子数。"
+    }
   ]
 };
